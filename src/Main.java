@@ -13,7 +13,7 @@ import java.util.Scanner;
         System.out.println("      WELCOME TO MEDMINDER");
         System.out.println("=================================");
 
-        // Name
+        
         System.out.print("Enter your name: ");
         String name = input.nextLine();
 
@@ -22,12 +22,12 @@ import java.util.Scanner;
             return;
         }
 
-        // Data structures
+        
         ArrayList<String> medications = new ArrayList<>();
         ArrayList<String> history = new ArrayList<>();
         HashMap<String, String> reminders = new HashMap<>();
 
-        // Add medications
+        
         System.out.print("Do you want to add medication? (Yes/No): ");
         String answer = input.nextLine();
 
@@ -60,7 +60,7 @@ import java.util.Scanner;
             System.out.println("No medications added.");
         }
 
-        // Main Menu
+        
         boolean running = true;
 
         while (running) {
@@ -103,7 +103,7 @@ import java.util.Scanner;
 
                     break;
 
-                // Mark Taken/Missed
+                
                 case 2:
 
                     if (medications.isEmpty()) {
@@ -147,7 +147,7 @@ import java.util.Scanner;
 
                     break;
 
-                // View History
+                
                 case 3:
 
                     if (history.isEmpty()) {
@@ -163,7 +163,7 @@ import java.util.Scanner;
 
                     break;
 
-                // Reminders
+                
                 case 4:
 
                     System.out.println("\n1. Add Reminder");
@@ -215,7 +215,7 @@ import java.util.Scanner;
 
                     break;
 
-                // Exit
+    
                 case 5:
 
                     System.out.println("Goodbye, " + name + "! Stay healthy!");
